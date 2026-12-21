@@ -1,4 +1,4 @@
-FROM alpine:3.24.3
+FROM alpine:3.25.1
 
 RUN set -ex \
     && apk add --no-cache ca-certificates \
